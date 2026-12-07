@@ -89,12 +89,5 @@ Considero-me uma pessoa proativa, com facilidade de aprendizagem, capacidade de 
   <a href="https://github.com/joaaoribeiro04" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a> 
 </div>
 
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=joaaoribeiro04&show_icons=true&theme=github_dark&hide_border=true&locale=pt-pt"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaaoribeiro04&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
-
 
 
