@@ -7,21 +7,13 @@
 Chamo-me João Pedro Mendes Ribeiro, tenho 23 anos e sou de Braga. Sou licenciado em Engenharia de Sistemas Informáticos
 pelo IPCA e frequento atualmente o Mestrado em Engenharia Informática na UPCA, em regime pós-laboral, com sólida
 formação em desenvolvimento de software, bases de dados, redes, desenvolvimento web e sistemas de informação.
+
 Realizei um estágio profissional de 6 meses como Programador Full Stack na NKA - New Knowledge Advice, onde desenvolvi
 e mantive uma aplicação web de apoio à produção, integrada com o sistema de gestão CEGID, em ambiente ágil, utilizando
 React e Next.js no frontend, Nest.js e GraphQL no backend, MySQL e SQL Server como bases de dados e Docker para
 containerização. Ao longo do percurso académico, desenvolvi diversos projetos práticos, individuais e em grupo, que
 me permitiram aprofundar competências em programação, análise e gestão de dados, conceção de sistemas, segurança
 informática e gestão de projetos.
-Possuo conhecimentos em linguagens de programação como Python, JavaScript, TypeScript, C, C#, Kotlin e SQL. Tenho
-experiência na utilização de bases de dados relacionais, nomeadamente PostgreSQL, SQL Server e MySQL, bem como
-conhecimentos de modelação e estruturação de dados e de Inteligência Artificial.
-Estou familiarizado com ferramentas e metodologias como Docker, Git e Scrum, tendo desenvolvido competências na
-organização, implementação e manutenção de projetos de software. Tenho também interesse em aprofundar conhecimentos
-nas áreas de Engenharia de Dados, Cloud Computing e plataformas de dados, particularmente Microsoft Azure e Databricks.
-Considero-me uma pessoa proativa, com facilidade de aprendizagem, capacidade de adaptação e gosto pelo trabalho em
-equipa. Procuro uma oportunidade que me permita aplicar os conhecimentos adquiridos, desenvolver novas competências
-e evoluir profissionalmente.
 
 ## Competências, Habilidades e Ferramentas
 
