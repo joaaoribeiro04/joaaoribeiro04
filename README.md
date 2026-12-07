@@ -2,10 +2,10 @@
 
 <img width="140px" alt="joaaoribeiro04 Github profile views" src="https://komarev.com/ghpvc/?username=joaaoribeiro04" /> [![Website](https://img.shields.io/website?label=portfolio&style=for-the-badge&url=https://Portfolio/)](https://portfolio.joaoribeiro.workers.dev/)
 
-## Tools
+## Competências, Habilidades e Ferramentas
 
 <table>
-  <tr><td><b>Languages</b><img align="center" alt="Js" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></td></tr>
+  <tr><td><b>Languages</b></td><td><img align="center" alt="Js" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></td></tr>
   <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Security &nbsp;/&nbsp; Spring Data JPA &nbsp;/&nbsp; Hibernate &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT &nbsp;/&nbsp; Webhooks</td></tr>
   <tr><td><b>Messaging</b></td><td>Apache Kafka</td></tr>
   <tr><td><b>Databases</b></td><td>PostgreSQL &nbsp;/&nbsp; Flyway</td></tr>
