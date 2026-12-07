@@ -5,13 +5,14 @@
 ## Competências, Habilidades e Ferramentas
 
 <table>
-  <tr><td><b>Languages</b></td><td><img align="center" alt="Js" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></td></tr>
-  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Security &nbsp;/&nbsp; Spring Data JPA &nbsp;/&nbsp; Hibernate &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT &nbsp;/&nbsp; Webhooks</td></tr>
-  <tr><td><b>Messaging</b></td><td>Apache Kafka</td></tr>
-  <tr><td><b>Databases</b></td><td>PostgreSQL &nbsp;/&nbsp; Flyway</td></tr>
-  <tr><td><b>Testing</b></td><td>JUnit</td></tr>
+  <tr><td><b>Linguagens</b></td><td><img align="center" alt="Js" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"></td></tr>
+  <tr><td><b>Dados</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Security &nbsp;/&nbsp; Spring Data JPA &nbsp;/&nbsp; Hibernate &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT &nbsp;/&nbsp; Webhooks</td></tr>
+  <tr><td><b>IA</b></td><td>Apache Kafka</td></tr>
+  <tr><td><b>Bases de Dados</b></td><td>PostgreSQL &nbsp;/&nbsp; Flyway</td></tr>
+  <tr><td><b>Cloud e DevOps</b></td><td>JUnit</td></tr>
   <tr><td><b>Tools</b></td><td>Maven &nbsp;/&nbsp; Docker &nbsp;/&nbsp; IntelliJ IDEA &nbsp;/&nbsp; Insomnia</td></tr>
-  <tr><td><b>Version control</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
+  <tr><td><b>Backend e Frameworks</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
+  <tr><td><b>Frontend</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
 </table>
 
 <br>
