@@ -1,4 +1,4 @@
-### Hello, I'm João Ribeiro 👋
+### Olá, Sou o João Ribeiro 👋
 
 <img width="140px" alt="joaaoribeiro04 Github profile views" src="https://komarev.com/ghpvc/?username=joaaoribeiro04" /> [![Website](https://img.shields.io/website?label=portfolio&style=for-the-badge&url=https://Portfolio/)](https://portfolio.joaoribeiro.workers.dev/)
 
