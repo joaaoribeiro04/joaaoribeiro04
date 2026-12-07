@@ -1,5 +1,11 @@
 ### Olá, Sou o João Ribeiro 👋
 
+🎓 Licenciado em Engenharia de Sistemas Informáticos | Mestrando em Engenharia Informática
+
+💻 Software Developer | Full Stack Development | Data Engineering
+
+📍 Braga, Portugal
+
 <img width="140px" alt="joaaoribeiro04 Github profile views" src="https://komarev.com/ghpvc/?username=joaaoribeiro04" /> [![Website](https://img.shields.io/website?label=portfolio&style=for-the-badge&url=https://Portfolio/)](https://portfolio.joaoribeiro.workers.dev/)
 
 ## Perfil
