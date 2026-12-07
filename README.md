@@ -42,29 +42,36 @@ e evoluir profissionalmente.
         <img align="center" alt="SQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/master/icons/mysql/mysql-original.svg">
     </td>
 </tr>
+<tr>
     <td><b>Inteligência Artificial</b></td>
     <td>
+        <img align="center" alt="OpenAI" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openai/openai-original.svg" style="margin-right: 10px;">
+        <img align="center" alt="Hugging Face" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/huggingface/huggingface-original.svg">
     </td>
 </tr>
-     <td><b>Bases de Dados</b></td>
+<tr>
+    <td><b>Bases de Dados</b></td>
     <td>
-        <img align="center" alt="Postgres" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" style="margin-right: 10px;">
+        <img align="center" alt="PostgreSQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg">
     </td>
 </tr>
-      <td><b>Cloud e DevOps</b></td>
+<tr>
+    <td><b>Cloud e DevOps</b></td>
     <td>
-        <img align="center" alt="Github" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" style="margin-right: 10px;">
+        <img align="center" alt="GitHub" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" style="margin-right: 10px;">
         <img align="center" alt="Git" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" style="margin-right: 10px;">
         <img align="center" alt="Docker" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" style="margin-right: 10px;">
         <img align="center" alt="Linux" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg">
     </td>
 </tr>
-      <td><b>Backend e Frameworks</b></td>
+<tr>
+    <td><b>Backend e Frameworks</b></td>
     <td>
-        <img align="center" alt="Nodejs" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" style="margin-right: 10px;">
+        <img align="center" alt="Node.js" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg">
     </td>
-    </tr>
-      <td><b>Frontend</b></td>
+</tr>
+<tr>
+    <td><b>Frontend</b></td>
     <td>
         <img align="center" alt="React" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" style="margin-right: 10px;">
         <img align="center" alt="HTML" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" style="margin-right: 10px;">
