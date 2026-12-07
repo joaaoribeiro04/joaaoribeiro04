@@ -1,6 +1,6 @@
 ### Olá, Sou o João Ribeiro 👋
 
-🎓 Licenciado em Engenharia de Sistemas Informáticos | Mestrando em Engenharia Informática
+🎓 Licenciatura em Engenharia de Sistemas Informáticos | Mestrado em Engenharia Informática
 
 📍 Braga, Portugal
 
