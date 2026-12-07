@@ -15,6 +15,18 @@ containerização. Ao longo do percurso académico, desenvolvi diversos projetos
 me permitiram aprofundar competências em programação, análise e gestão de dados, conceção de sistemas, segurança
 informática e gestão de projetos.
 
+Possuo conhecimentos em linguagens de programação como Python, JavaScript, TypeScript, C, C#, Kotlin e SQL. Tenho
+experiência na utilização de bases de dados relacionais, nomeadamente PostgreSQL, SQL Server e MySQL, bem como
+conhecimentos de modelação e estruturação de dados e de Inteligência Artificial.
+
+Estou familiarizado com ferramentas e metodologias como Docker, Git e Scrum, tendo desenvolvido competências na
+organização, implementação e manutenção de projetos de software. Tenho também interesse em aprofundar conhecimentos
+nas áreas de Engenharia de Dados, Cloud Computing e plataformas de dados, particularmente Microsoft Azure e Databricks.
+
+Considero-me uma pessoa proativa, com facilidade de aprendizagem, capacidade de adaptação e gosto pelo trabalho em
+equipa. Procuro uma oportunidade que me permita aplicar os conhecimentos adquiridos, desenvolver novas competências
+e evoluir profissionalmente.
+
 ## Competências, Habilidades e Ferramentas
 
 <table>
