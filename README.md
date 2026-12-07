@@ -2,6 +2,20 @@
 
 <img width="140px" alt="joaaoribeiro04 Github profile views" src="https://komarev.com/ghpvc/?username=joaaoribeiro04" /> [![Website](https://img.shields.io/website?label=portfolio&style=for-the-badge&url=https://Portfolio/)](https://portfolio.joaoribeiro.workers.dev/)
 
+## Tools
+
+<table>
+  <tr><td><b>Languages</b></td><td>Java &nbsp;/&nbsp; SQL</td></tr>
+  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Security &nbsp;/&nbsp; Spring Data JPA &nbsp;/&nbsp; Hibernate &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT &nbsp;/&nbsp; Webhooks</td></tr>
+  <tr><td><b>Messaging</b></td><td>Apache Kafka</td></tr>
+  <tr><td><b>Databases</b></td><td>PostgreSQL &nbsp;/&nbsp; Flyway</td></tr>
+  <tr><td><b>Testing</b></td><td>JUnit</td></tr>
+  <tr><td><b>Tools</b></td><td>Maven &nbsp;/&nbsp; Docker &nbsp;/&nbsp; IntelliJ IDEA &nbsp;/&nbsp; Insomnia</td></tr>
+  <tr><td><b>Version control</b></td><td>Git &nbsp;/&nbsp; GitHub</td></tr>
+</table>
+
+<br>
+
 ##
 
 <div style="display: inline_block"><br>
