@@ -2,7 +2,7 @@
 
 <img width="140px" alt="joaaoribeiro04 Github profile views" src="https://komarev.com/ghpvc/?username=joaaoribeiro04" /> [![Website](https://img.shields.io/website?label=portfolio&style=for-the-badge&url=https://Portfolio/)](https://portfolio.joaoribeiro.workers.dev/)
 
-## Perfil Profissional
+## Perfil
 
 Chamo-me João Pedro Mendes Ribeiro, tenho 23 anos e sou de Braga. Sou licenciado em Engenharia de Sistemas Informáticos
 pelo IPCA e frequento atualmente o Mestrado em Engenharia Informática na UPCA, em regime pós-laboral, com sólida
@@ -38,10 +38,10 @@ e evoluir profissionalmente.
         <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="margin-right: 10px;">
         <img align="center" alt="Kotlin" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" style="margin-right: 10px;">
         <img align="center" alt="C" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" style="margin-right: 10px;">
-        <img align="center" alt="C#" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
+        <img align="center" alt="C#" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" style="margin-right: 10px;">
+        <img align="center" alt="SQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/master/icons/mysql/mysql-original.svg">
     </td>
 </tr>
-  <tr><td><b>Dados</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Security &nbsp;/&nbsp; Spring Data JPA &nbsp;/&nbsp; Hibernate &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT &nbsp;/&nbsp; Webhooks</td></tr>
   <tr><td><b>IA</b></td><td>Apache Kafka</td></tr>
   <tr><td><b>Bases de Dados</b></td><td>PostgreSQL &nbsp;/&nbsp; Flyway</td></tr>
   <tr><td><b>Cloud e DevOps</b></td><td>JUnit</td></tr>
