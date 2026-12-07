@@ -45,13 +45,6 @@ e evoluir profissionalmente.
         </td>
     </tr>
     <tr>
-        <td><b>Inteligência Artificial</b></td>
-        <td>
-            <img align="center" alt="OpenAI" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/openai/openai-original.svg" style="margin-right: 10px;">
-            <img align="center" alt="Hugging Face" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/huggingface/huggingface-original.svg">
-        </td>
-    </tr>
-    <tr>
         <td><b>Bases de Dados</b></td>
         <td>
             <img align="center" alt="PostgreSQL" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg">
