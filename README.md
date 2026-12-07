@@ -63,6 +63,7 @@ e evoluir profissionalmente.
     <td>
         <img align="center" alt="Nodejs" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" style="margin-right: 10px;">
     </td>
+    </tr>
       <td><b>Frontend</b></td>
     <td>
         <img align="center" alt="React" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" style="margin-right: 10px;">
