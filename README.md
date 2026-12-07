@@ -5,7 +5,16 @@
 ## Competências, Habilidades e Ferramentas
 
 <table>
-  <tr><td><b>Linguagens</b></td><td><img align="center" alt="Js" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"><img align="center" alt="Ts" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg"></td></tr>
+<tr>
+    <td><b>Linguagens</b></td>
+    <td>
+        <img align="center" alt="JavaScript" height="40" width="40"
+             src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg"
+             style="margin-right: 10px;">
+        <img align="center" alt="TypeScript" height="40" width="40"
+             src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
+    </td>
+</tr>
   <tr><td><b>Dados</b></td><td>Spring Boot &nbsp;/&nbsp; Spring Security &nbsp;/&nbsp; Spring Data JPA &nbsp;/&nbsp; Hibernate &nbsp;/&nbsp; REST APIs &nbsp;/&nbsp; JWT &nbsp;/&nbsp; Webhooks</td></tr>
   <tr><td><b>IA</b></td><td>Apache Kafka</td></tr>
   <tr><td><b>Bases de Dados</b></td><td>PostgreSQL &nbsp;/&nbsp; Flyway</td></tr>
