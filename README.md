@@ -72,7 +72,6 @@ Considero-me uma pessoa proativa, com facilidade de aprendizagem, capacidade de 
     </tr>
 </table>
 
-<br>
 
   ## Contactos e Redes Profissionais
   
