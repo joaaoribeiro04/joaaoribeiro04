@@ -8,7 +8,9 @@
 
 ## Perfil
 
-Chamo-me João Pedro Mendes Ribeiro, tenho 23 anos e sou de Braga. Licenciado em Engenharia de Sistemas Informáticos pelo IPCA, frequento atualmente o Mestrado em Engenharia Informática na UPCA, em regime pós-laboral. Realizei um estágio profissional de 6 meses como Programador Full Stack na NKA, onde desenvolvi e mantive uma aplicação web de apoio à produção, integrada com o sistema de gestão CEGID, em ambiente ágil e com tecnologias como React, NestJS, SQL Server e Docker.
+Chamo-me João Pedro Mendes Ribeiro, tenho 23 anos e sou de Braga. Licenciado em Engenharia de Sistemas Informáticos pelo IPCA, frequento atualmente o Mestrado em Engenharia Informática na UPCA, em regime pós-laboral.
+
+Realizei um estágio profissional de 6 meses como Programador Full Stack na NKA, onde desenvolvi e mantive uma aplicação web de apoio à produção, integrada com o sistema de gestão CEGID, em ambiente ágil e com tecnologias como React, NestJS, SQL Server e Docker.
 
 No percurso académico, desenvolvi projetos individuais e em grupo que me permitiram aprofundar competências em programação, inteligência artificial, engenharia de dados, cloud, conceção de sistemas, segurança informática e gestão de projetos.
 
